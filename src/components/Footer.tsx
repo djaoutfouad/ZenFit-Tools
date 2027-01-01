@@ -45,11 +45,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
             </p>
             <div className="pt-2">
               <a
-                href="mailto:djaoutfouad19762321@gmail.com"
+                href="mailto:zenfittools@gmail.com"
                 className="flex items-center gap-2 text-xs font-semibold text-amber-400 hover:text-amber-300 transition-colors"
               >
                 <Mail className="w-3.5 h-3.5" />
-                <span>djaoutfouad19762321@gmail.com</span>
+                <span>zenfittools@gmail.com</span>
               </a>
             </div>
           </div>
@@ -156,7 +156,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
             <div className="flex items-center gap-2">
               <span>© {currentYear} ZenFit Tools. All rights reserved.</span>
               <span className="hidden sm:inline">•</span>
-              <span className="text-slate-300">Official Contact: djaoutfouad19762321@gmail.com</span>
+              <span className="text-slate-300">Official Contact: zenfittools@gmail.com</span>
             </div>
 
             {/* Static Legal Page Links */}
