@@ -53,7 +53,7 @@ export const AboutPage: React.FC = () => {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 text-amber-600 text-xs font-bold uppercase tracking-wider mb-3">
               Transparency &amp; Educational Standards
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900">About ZenFit Tools</h1>
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900">About ZenFit Tools</h1><div className="flex items-center gap-4 mt-5"><img src="/media-generation-fouad-office-white-polo-0-9245ac78-79f5-4894-a8a4-3d14765f0547.webp" alt="Fouad Djaout, owner of ZenFit Tools" width={96} height={96} loading="lazy" className="w-24 h-24 rounded-2xl object-cover border border-slate-200" /><div><p className="font-extrabold text-slate-900">Fouad Djaout</p><p className="text-sm text-slate-600">Owner &amp; Operator, ZenFit Tools</p></div></div>
             <p className="text-sm sm:text-base text-slate-600 mt-3 max-w-3xl leading-relaxed">
               ZenFit Tools is owned and operated by Fouad Djaout. It is an educational physiological analytics platform engineered to help athletes and fitness enthusiasts understand published sports science formulas, metabolic models, and body composition estimates.
             </p>
