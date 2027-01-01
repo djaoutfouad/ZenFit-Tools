@@ -283,7 +283,7 @@ export const CALCULATORS_CATALOG: CalculatorMeta[] = [
     detailedFormulaHtml: `
       <p class="mb-2"><strong>Tanaka Equation (2001):</strong> Max HR = 208 - (0.7 × Age)</p>
       <p class="mb-3"><strong>Karvonen Heart Rate Reserve (HRR):</strong> Target HR = Resting HR + [% Intensity × (Max HR - Resting HR)]</p>
-      <p class="text-sm text-slate-600">Calculates estimated thresholds for Zone 1 (Recovery 50-60%), Zone 2 (Base Aerobic 60-70%), Zone 3 (Tempo 70-80%), Zone 4 (Threshold 80-90%), and Zone 5 (VO2 Max 90-100%).</p>
+      <p class="text-sm text-slate-600">Worked example: age 40, resting HR 60. Tanaka HRmax is about 180, so reserve is 120. Zone 2 at 60-70% of reserve is 132-144 bpm; Zone 4 at 80-90% is 156-168 bpm. Interpretation: most easy volume should feel conversational in Zone 2; save Zone 4 for planned intervals. Methodology note: age formulas can be off by 10 bpm or more, so use perceived effort too. Disclaimer: estimates only, not medical advice; consult a clinician before maximal testing. Calculates estimated thresholds for Zone 1 (Recovery 50-60%), Zone 2 (Base Aerobic 60-70%), Zone 3 (Tempo 70-80%), Zone 4 (Threshold 80-90%), and Zone 5 (VO2 Max 90-100%).</p>
     `,
     scientificGuidelines: [
       'American Heart Association (AHA) Exercise Standards for Testing and Training',
