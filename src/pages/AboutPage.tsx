@@ -55,7 +55,7 @@ export const AboutPage: React.FC = () => {
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900">About ZenFit Tools</h1>
             <p className="text-sm sm:text-base text-slate-600 mt-3 max-w-3xl leading-relaxed">
-              ZenFit Tools is an educational physiological analytics platform engineered to help athletes and fitness enthusiasts understand published sports science formulas, metabolic models, and body composition estimates.
+              ZenFit Tools is owned and operated by Fouad Djaout. It is an educational physiological analytics platform engineered to help athletes and fitness enthusiasts understand published sports science formulas, metabolic models, and body composition estimates.
             </p>
           </header>
 
