@@ -2187,7 +2187,7 @@ export const CalculatorWorkspace: React.FC<CalculatorWorkspaceProps> = ({
               })()}
 
               {calc.id === 'body_recomposition' && (() => {
-                const tdeeVal = calculateTDEE(gender, age, heightCm, weightKg, activityMultiplier).tdee;
+                const tdeeVal = recompTdee;
                 const res = calculateBodyRecomposition(weightKg, tdeeVal, recompExperience, recompPreference);
                 return (
                   <div className="space-y-6">
