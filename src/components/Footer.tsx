@@ -10,7 +10,7 @@ interface FooterProps {
 }
 
 export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
-  const currentYear = 2026;
+  const currentYear = new Date().getFullYear();
   const location = useLocation();
 
   const isSensitiveLegalPage = [
