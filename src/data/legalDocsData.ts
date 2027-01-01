@@ -31,7 +31,7 @@ export const LEGAL_DOCS: Record<LegalDocType, LegalDoc> = {
       {
         heading: '1. Commitment to Biometric Data Privacy',
         paragraphs: [
-          'At ZenFit Tools (accessible via our official domains, contact: zenfittools@gmail.com), visitor privacy is our highest priority. This Privacy Policy documents how personal data is handled in full compliance with the European Union General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), and international privacy frameworks.',
+          'At ZenFit Tools (accessible via our official domains, contact: djaoutfouad19762321@gmail.com), visitor privacy is our highest priority. This Privacy Policy documents how personal data is handled in full compliance with the European Union General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), and international privacy frameworks.',
         ],
       },
       {
@@ -51,7 +51,7 @@ export const LEGAL_DOCS: Record<LegalDocType, LegalDoc> = {
       {
         heading: '4. Direct Communication & Inquiries',
         paragraphs: [
-          'When contacting us directly via zenfittools@gmail.com or our contact portal (powered by EmailJS client transmission), we only process the sender name, email address, and message content for the explicit purpose of responding to your inquiry or feedback. We never sell, lease, or distribute your email address to commercial marketing firms or third parties.',
+          'When contacting us directly via djaoutfouad19762321@gmail.com or our contact portal (powered by EmailJS client transmission), we only process the sender name, email address, and message content for the explicit purpose of responding to your inquiry or feedback. We never sell, lease, or distribute your email address to commercial marketing firms or third parties.',
         ],
       },
     ],
@@ -171,7 +171,7 @@ export const LEGAL_DOCS: Record<LegalDocType, LegalDoc> = {
       {
         heading: '2. Transparency & Scientific Inquiries',
         paragraphs: [
-          'We maintain full transparency regarding all equations, coefficient multipliers, and mathematical models. For questions, citations, or inquiries, please contact us at zenfittools@gmail.com.',
+          'We maintain full transparency regarding all equations, coefficient multipliers, and mathematical models. For questions, citations, or inquiries, please contact us at djaoutfouad19762321@gmail.com.',
         ],
       },
     ],
