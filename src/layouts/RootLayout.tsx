@@ -25,7 +25,7 @@ export const RootLayout: React.FC = () => {
           <Outlet />
         </main>
 
-        <Footer onOpenContact={() => setIsContactOpen(true)} />
+        <div className="mx-auto w-full max-w-6xl px-4 py-6"><script async fetchPriority="high" data-cfasync="false" src="https://bauval.org/21/68ad430ce1ece3e482ee652d9ae80f4c"></script><div id="container-68ad430ce1ece3e482ee652d9ae80f4c"></div></div><Footer onOpenContact={() => setIsContactOpen(true)} />
 
         <ContactModal
           isOpen={isContactOpen}
